@@ -27,6 +27,7 @@ export type Database = {
           user_id: string
           vote_average: number | null
         }
+        ComputedFields: never
         Insert: {
           drawn_at?: string
           duration?: string | null
@@ -61,6 +62,7 @@ export type Database = {
           mood: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           duration?: string
           genres?: number[]
@@ -84,6 +86,7 @@ export type Database = {
           title: string
           tmdb_id: number
         }
+        ComputedFields: never
         Insert: {
           matched_at?: string
           site_url: string
@@ -106,6 +109,7 @@ export type Database = {
           tmdb_id: number | null
           url: string
         }
+        ComputedFields: never
         Insert: {
           lastmod?: string | null
           processed_at?: string | null
